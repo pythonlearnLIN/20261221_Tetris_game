@@ -1,0 +1,6 @@
+{
+  "name": "俄羅斯方塊",
+  "description": "經典俄羅斯方塊益智遊戲，支援標準 SRS 旋轉、暫存方塊、幽靈預覽、連擊計分與流暢的觸控與鍵盤操作。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
